@@ -6,7 +6,7 @@
   - [Team Rules](https://github.com/codestates/moyeora/wiki/Team-Rules)
 
 - ABOUT PROJECT
-  - [Requirements](https://github.com/codestates/FormBakery/wiki/Requirements)
+  - [Requirements](https://github.com/codestates/moyeora/wiki/Requirements)
   - [DB schema & API doc](https://github.com/codestates/FormBakery/wiki/DB-Schema-&-API)
   - [FlowChart](https://github.com/codestates/FormBakery/wiki/FlowChart)
   - [Prototype](https://github.com/codestates/FormBakery/wiki/Prototype)
