@@ -1,5 +1,5 @@
 - INTRODUCTION
-  - [moyeora](https://github.com/codestates/FormBakery/wiki)
+  - [moyeora](https://github.com/codestates/moyeora/wiki)
 
 - TEAM
   - [Worklog](https://github.com/codestates/FormBakery/wiki/Worklog)
