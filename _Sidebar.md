@@ -8,7 +8,7 @@
 - ABOUT PROJECT
   - [Requirements](https://github.com/codestates/moyeora/wiki/Requirements)
   - [DB schema & API doc](https://github.com/codestates/moyeora/wiki/DB-Schema-&-API)
-  - [FlowChart](https://github.com/codestates/FormBakery/wiki/FlowChart)
+  - [FlowChart](https://github.com/codestates/moyeora/wiki/FlowChart)
   - [Prototype](https://github.com/codestates/FormBakery/wiki/Prototype)
 
 - TECH REFERENCES
