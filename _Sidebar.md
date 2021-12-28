@@ -12,4 +12,4 @@
   - [Prototype](https://github.com/codestates/moyeora/wiki/Prototype)
 
 - TECH REFERENCES
-  - [TECH REFERENCES](https://github.com/codestates/FormBakery/wiki/References)
+  - [TECH REFERENCES](https://github.com/codestates/moyeora/wiki/References)
