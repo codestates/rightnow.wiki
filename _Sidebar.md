@@ -3,7 +3,7 @@
 
 - TEAM
   - [Worklog](https://github.com/codestates/moyeora/wiki/Worklog)
-  - [Team Rules](https://github.com/codestates/FormBakery/wiki/Team-Rules)
+  - [Team Rules](https://github.com/codestates/moyeora/wiki/Team-Rules)
 
 - ABOUT PROJECT
   - [Requirements](https://github.com/codestates/FormBakery/wiki/Requirements)
