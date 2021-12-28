@@ -34,7 +34,7 @@
 
 <br/>
 
-## Advanced
+## Advanced Challenge
 - [ ] 지도 위에 방보기
 - [ ] 채팅 기능 (이미지)
 - [ ] 채팅 기능 (음성 채팅)
