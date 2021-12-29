@@ -12,6 +12,8 @@ logo
 
 - **Deployment:** `RDS` `Route53` `S3` `EC2` `Load balancer` `cloudfront`
 
+![](https://cdn.discordapp.com/attachments/919801014239002675/925586538774016110/2021-12-29_12.10.01.png)
+
 # TEAM CodeBaker
 <img src="https://cdn.discordapp.com/attachments/870468027773251616/923224816339783690/KakaoTalk_Photo_2021-12-22-23-44-50.jpeg" width="320" height="90"></img>
 
