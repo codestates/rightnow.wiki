@@ -7,4 +7,4 @@
 
 # API
 
-👉🏻 [moyeora API GitBook Link](https://app.gitbook.com/o/bG5imH4yT3U4nsy7lwe9/s/tirBJIYHQyv3GN7KIxvD/reference/api-reference/user/update)
+👉🏻 [moyeora API GitBook Link](https://moyeora.gitbook.io/api-docs/QKwZQ5JnuOYEc4zO35aw/)
