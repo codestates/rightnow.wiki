@@ -9,6 +9,8 @@
 
 ![](https://cdn.discordapp.com/attachments/916188054576844830/925705280602390558/05__.jpg)
 
+<br/>
+
 ## Login & Logout Page
 
 ![](https://cdn.discordapp.com/attachments/916188054576844830/925705279948083230/02_.jpg)
@@ -38,8 +40,8 @@
 ![](https://cdn.discordapp.com/attachments/916188054576844830/925705281915199518/15__.jpg)
 
 <br>
-## Admin Page (user & room & category & reported user & reported room)
 
+## Admin Page (user & room & category & reported user & reported room)
 ![](https://cdn.discordapp.com/attachments/916188054576844830/925705325603082281/16_admin_-_.jpg)
 ![](https://cdn.discordapp.com/attachments/916188054576844830/925705325603082281/16_admin_-_.jpg)
 ![](https://cdn.discordapp.com/attachments/916188054576844830/925705326303526982/19__-_.jpg)
