@@ -4,6 +4,17 @@
 logo
 
 # MAIN FEATURE
+- Kakao, Google을 통해 소셜로그인을 할수 있습니다.
+- 내가 원하는 지역에 원하는 카테고리로 채팅방을 만들수 있습니다.
+- 내가 원하는 반경에 위치한 사람들만 내가 만든 방에 들어오게 할수 있습니다.
+- 비밀번호를 생성하여 비밀번호를 아는 사람들만 들어올수 있는 private room을 생서할 수 있습니다.
+- 공지사항을 채팅방 내에 띄어 공지를 공유할수 있습니다.
+- 내가 참여하고 싶은 카테고리의 방을 검색하여 모임에 참여할수 있습니다.
+- 내가 원하는 거리를 설정하여 그 안에 있는 채팅방만을 검색할수 있습니다.
+- 커뮤니티 매너를 지키지 못한 사람들을 신고할 수 있습니다.
+- 커뮤니티 매너를 지키지 못한 방들을 신고할 수 있습니다.
+- moyeora 관리자는 신고받은 유저를 활동정지 시킬수 있습니다.
+- moyeora 관리자는 신고받은 방을 삭제할수 있습니다.
 
 # TECH STACK
 - **Front-End:** `JavaScript` `TypeScript` `React` `React-Router` `React-Hooks` `React-Memo` `Redux` `Redux-toolkit` `HTML` `CSS` `axios` `Styled-Component` `TailwindCSS`
