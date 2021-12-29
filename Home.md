@@ -44,4 +44,4 @@ TEAM CodeBaker는 코드스테이츠 34기 2주, 4주 프로젝트를 통해 결
 
 # REFERNECES
 
-👉🏻 Back-End API Infomation: [moyeora API Docs](https://app.gitbook.com/o/bG5imH4yT3U4nsy7lwe9/s/tirBJIYHQyv3GN7KIxvD/reference/api-reference/user) 
+👉🏻 Back-End API Infomation: [moyeora API Docs](https://moyeora.gitbook.io/api-docs/QKwZQ5JnuOYEc4zO35aw/)  
