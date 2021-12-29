@@ -33,7 +33,8 @@
 ![](https://cdn.discordapp.com/attachments/916188054576844830/925705281915199518/15__.jpg)
 
 <br>
- #3 Admin Page (user & room & category & reported user & reported room). 
+ #3 Admin Page (user & room & category & reported user & reported room)
+
 ![](https://cdn.discordapp.com/attachments/916188054576844830/925705325603082281/16_admin_-_.jpg)
 ![](https://cdn.discordapp.com/attachments/916188054576844830/925705325603082281/16_admin_-_.jpg)
 ![](https://cdn.discordapp.com/attachments/916188054576844830/925705326303526982/19__-_.jpg)
