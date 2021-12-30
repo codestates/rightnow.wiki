@@ -57,7 +57,7 @@
 - **Contributions**
   - **Basic**
     - 아이디어 기획
-    - Wireframe 작성
+    - Prototype 작성
     - 로고 디자인
   - **Front**
   - **Back**
@@ -75,7 +75,7 @@
 - **Contributions**
   - **Basic**
     - 아이디어 기획
-    - Wireframe 작성
+    - Prototype 작성
     - 로고 디자인
   - **Front**
   - **Back**
