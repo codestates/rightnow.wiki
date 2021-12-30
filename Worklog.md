@@ -60,7 +60,6 @@
     - Wireframe 작성
     - 로고 디자인
   - **Front**
-
   - **Back**
 
 </div>
