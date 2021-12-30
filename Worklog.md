@@ -75,8 +75,8 @@
 - **Contributions**
   - **Basic**
     - 아이디어 기획
-    - DB 작성
-    - API 작성
+    - Wireframe 작성
+    - 로고 디자인
   - **Front**
   - **Back**
 
