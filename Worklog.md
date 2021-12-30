@@ -10,10 +10,15 @@
 - **Contributions**
   - **Basic**
     - 아이디어 기획
+    - Architecture Diagram 작성
     - DB 작성
     - API 작성
   - **Front**
   - **Back**
+    - 로그인(소셜로그인), 로그아웃, 회원가입, 회원탈퇴
+    - 마이페이지(회원정보수정, 내가 만든 방/ 내가 참가중인 방 보기)
+    - 관리자 페이지(신고내역, 유저정지, 방 삭제, 카테고리 CRUD)
+    - 유저/ 방 신고하기
 
 
 </div>
@@ -29,6 +34,7 @@
 - **Contributions**
   - **Basic**
     - 아이디어 기획
+    - Architecture Diagram 작성
     - DB 작성
     - API 작성
   - **Front**
