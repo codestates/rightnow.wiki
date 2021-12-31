@@ -60,6 +60,11 @@
     - Prototype 작성
     - 로고 디자인
   - **Front**
+    - redux 설계
+    - router 분기 설계
+    - api 파일 작업
+    - 랜딩페이지
+    - 회원 관련 페이지(로그인, 회원가입, 비밀번호 찾기, 마이페이지)
   - **Back**
 
 </div>
@@ -69,7 +74,7 @@
 <summary>김도연</summary>
 <div markdown="1">
 
-- **GITHUB:** [Kimdoyeonn](https://github.com/kimdoyeonn)
+- **GITHUB:** [kimdoyeonn](https://github.com/kimdoyeonn)
 - **Position:** Front-End
 - **Stack:**
 - **Contributions**
@@ -78,6 +83,9 @@
     - Prototype 작성
     - 로고 디자인
   - **Front**
+    - router 분기 설계
+    - 메인 페이지
+    - 채팅 페이지
   - **Back**
 
 
