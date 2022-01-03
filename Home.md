@@ -5,7 +5,7 @@ logo
 
 
 
-👉🏻 [moyeora 사이트 바로가기]()  
+👉🏻 [rightnow 사이트 바로가기]()  
 
 <br/>
 
@@ -47,4 +47,4 @@ TEAM CodeBaker는 코드스테이츠 34기 2주, 4주 프로젝트를 통해 결
 
 # REFERNECES
 
-👉🏻 Back-End API Infomation: [moyeora API Docs](https://moyeora.gitbook.io/api-docs/QKwZQ5JnuOYEc4zO35aw/)  
+👉🏻 Back-End API Infomation: [rightnow API Docs](https://moyeora.gitbook.io/api-docs/QKwZQ5JnuOYEc4zO35aw/)  
