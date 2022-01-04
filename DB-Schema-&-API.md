@@ -7,4 +7,4 @@
 
 # API
 
-👉🏻 [moyeora API GitBook Link](https://moyeora.gitbook.io/api-docs/QKwZQ5JnuOYEc4zO35aw/)
+👉🏻 [rightnow API GitBook Link](https://moyeora.gitbook.io/api-docs/QKwZQ5JnuOYEc4zO35aw/)
