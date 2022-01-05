@@ -13,7 +13,6 @@
 |TypeScript|https://www.typescriptlang.org/|
 |Sass|https://sass-lang.com/|
 |JSX|https://ko.reactjs.org/docs/introducing-jsx.html|
-|Javascript|https://developer.mozilla.org/ko/docs/Web/JavaScript|
 |HTML|https://developer.mozilla.org/ko/docs/Web/HTML|
 |CSS|https://developer.mozilla.org/ko/docs/Web/API/CSS|
 |Node.js|https://nodejs.org/en/|
