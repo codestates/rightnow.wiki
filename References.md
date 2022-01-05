@@ -15,7 +15,12 @@
 |Express|https://expressjs.com/|
 |Sequelize|https://sequelize.org/v5/|
 |MySQL|https://www.mysql.com/|
+|bcrypt|https://www.npmjs.com/package/bcrypt|
+|Multer|https://www.npmjs.com/package/multer|
 |JWT|https://jwt.io/|
+|OAuth|https://ko.wikipedia.org/wiki/OAuth|
+|node-cron|https://www.npmjs.com/package/node-cron|
+|Socket.io|https://www.npmjs.com/package/socket.io|
 |EC2|https://aws.amazon.com/|
 |S3|https://aws.amazon.com/|
 |LoadBalancer|https://aws.amazon.com/|
