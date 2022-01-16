@@ -21,5 +21,5 @@
 
 # REFERNECES
 
-👉🏻 Back-End API Infomation: [rightnow API Docs](https://moyeora.gitbook.io/api-docs/QKwZQ5JnuOYEc4zO35aw/)  
+👉🏻 Back-End API Infomation: [rightnow API Docs](https://subi.gitbook.io/rightnow/)  
 👉🏻 Socket Communication: [rightnow Socket](https://brainy-ballcap-627.notion.site/right-now-socket-cce97c4fbc134eb6b04a9912ece33690)  
