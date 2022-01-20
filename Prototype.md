@@ -1,6 +1,6 @@
 # Prototype
 
-[Prototype](https://www.figma.com/proto/ffXiZogbhOdGHm4b1FjDoU/Untitled?node-id=37%3A841&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=37%3A964&show-proto-sidebar=1)
+Link: [Prototype](https://www.figma.com/proto/ffXiZogbhOdGHm4b1FjDoU/Untitled?node-id=37%3A841&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=37%3A964&show-proto-sidebar=1)
 
 <!--
 ## Landing Page
