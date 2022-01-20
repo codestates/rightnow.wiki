@@ -1,7 +1,7 @@
 # DB Schema 
-![](https://cdn.discordapp.com/attachments/916188054576844830/930710550969741372/2022-01-12_3.17.28.png)
+![](https://cdn.discordapp.com/attachments/916188054576844830/933555734552129536/2022-01-20_11.56.31.png)
 
-👉🏻 [Database Diagram Link](https://dbdiagram.io/d/61cbba0d3205b45b73d01dca)
+👉🏻 [Database Diagram Link](https://dbdiagram.io/d/61e8ce57bb7a64698601df90)
 
 <br>
 
