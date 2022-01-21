@@ -58,7 +58,7 @@
 
 - **GITHUB:** [JangSeBaRi](https://github.com/JangSeBaRi)
 - **Position:** Front-End
-- **Stack:** html, css, js, react, react-router-dom, react-toolkit, react-hooks axios, tailwind, typeScriptm, git
+- **Stack:** html, css, js, react, react-router-dom, react-hooks, redux-toolkit, redux-persist, axios, tailwind, typeScript, git
 - **Contributions**
   - **Basic**
     - 아이디어 기획
