@@ -82,7 +82,7 @@
 
 - **GITHUB:** [kimdoyeonn](https://github.com/kimdoyeonn)
 - **Position:** Front-End
-- **Stack:**
+- **Stack:** TypeScript, React.js, Redux, Redux-Toolkit, Styled-Components, Tailwindcss, Axios, Git
 - **Contributions**
   - **Basic**
     - 아이디어 기획
