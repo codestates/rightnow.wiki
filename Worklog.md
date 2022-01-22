@@ -5,7 +5,7 @@
 <div markdown="1">
 
 - **GITHUB:** [JeongSubi](https://github.com/JeongSubi)
-- **Position:** Back-End
+- **Position:** Back-End, TEAM LEADER
 - **Stack:** `TypeScript` `JavaScript` `Node.js` `Express` `Sequelize` `MySQL` `OAuth` `JWT` `bcrypt` `Multer` `Node-mailer` `node-cron` `Axios` `Git` `AWS`
 - **Contributions**
   - **Basic**
