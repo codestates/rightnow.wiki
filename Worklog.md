@@ -6,7 +6,7 @@
 
 - **GITHUB:** [JeongSubi](https://github.com/JeongSubi)
 - **Position:** Back-End
-- **Stack:**
+- **Stack:** `TypeScript` `JavaScript` `Node.js` `Express` `Sequelize` `MySQL` `OAuth` `JWT` `bcrypt` `Multer` `Node-mailer` `node-cron` `Axios` `Git` `AWS`
 - **Contributions**
   - **Basic**
     - 아이디어 기획
@@ -29,7 +29,7 @@
 
 - **GITHUB:** [PARKNAMSU](https://github.com/PARKNAMSU)
 - **Position:** Back-End
-- **Stack:**
+- **Stack:** `TypeScript` `JavaScript` `Node.js` `Express` `Sequelize` `MySQL` `Multer` `Axios` `Git` `AWS` `Socker.io`
 - **Contributions**
   - **Basic**
     - 아이디어 기획
@@ -58,7 +58,7 @@
 
 - **GITHUB:** [JangSeBaRi](https://github.com/JangSeBaRi)
 - **Position:** Front-End
-- **Stack:** html, css, js, react, react-router-dom, react-hooks, redux-toolkit, redux-persist, axios, tailwind, typeScript, git
+- **Stack:** `HTML` `CSS` `JavaScript` `React` `React-router-dom` `React-hooks` `Redux-toolkit` `Redux-persist` `Axios` `Tailwind` `TypeScript` `Git` `AWS`
 - **Contributions**
   - **Basic**
     - 아이디어 기획
@@ -84,7 +84,7 @@
 
 - **GITHUB:** [kimdoyeonn](https://github.com/kimdoyeonn)
 - **Position:** Front-End
-- **Stack:** TypeScript, React.js, Redux, Redux-Toolkit, Styled-Components, Tailwindcss, Axios, Git
+- **Stack:** `TypeScript` `React.js` `Redux` `Redux-Toolkit` `Styled-Components` `Tailwindcss` `Axios` `Git` `AWS`
 - **Contributions**
   - **Basic**
     - 아이디어 기획
